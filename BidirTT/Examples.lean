@@ -46,6 +46,8 @@ def fstDepPair : Raw := .fst depPairAnn
 
 def sndDepPair : Raw := .snd depPairAnn
 
+def univMax : Raw := .univ (.max 0 1)
+
 def natTwo : Raw :=
   .succ (.succ .zero)
 

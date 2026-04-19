@@ -27,7 +27,7 @@ mutual
     | empty : Val
     | id   : Val → Val → Val → Val
     | refl : Val
-    | univ : Nat → Val
+    | univ : Level → Val
 
   inductive Closure where
     | mk : List Val → Tm → Closure
